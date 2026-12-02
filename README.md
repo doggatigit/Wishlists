@@ -1,4 +1,4 @@
 ## Download
-**[Website here](https://github.com/doggatigit/Wishlists/releases)**  
+**[Website here](https://doggatigit.github.io/Wishlists/index.html)**  
   
-**[Download the latest version here](https://www.makeship.com/products/two-time-plush)**
+**[Download the latest version here](https://github.com/doggatigit/Wishlists/releases/latest)**
