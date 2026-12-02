@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; connect-src 'self' https://github.com;">
+        <meta http-equiv="X-Content-Security-Policy" content="default-src 'self'; script-src 'self'">
+        <title>Wishlists V1.0</title>
+        <link rel="stylesheet" href="styles.css">
+    </head>
+<body>
+    <!--<h1>Hello from Electron renderer!</h1>
+    <p>👋</p> -->
+    <p id="info"></p>
+
+    <div id="settings-panel" class="settings-panel">
+  <h3>Theme</h3>
+
+  <!-- Option A: Built-in image presets in your app folder -->
+  <label>
+    Background:
+    <select id="bg-preset" data-css-var="--bg-image">
+      <option value="url('Images/coolbg1.png')">Warm</option>
+      <option value="url('Images/coolbg2.png')">Cold</option>
+      <option value="url('Images/coolbg3.png')">Green</option>
+      <!--<option value="url('Images/Light.png')">Light</option>-->
+      <option value="url('Images/nobg1')">Dark</option>
+    </select>
+  </label>
+
+  <label class="bar-set">
+    Menu Bar Style:
+    <select id="bar-preset" data-css-var="--bar-style">
+      <option value="4px">Default</option>
+      <option value="0px">Glass</option>
+    </select>
+  </label>
+
+  <label class="sel-set">
+    Select Style:
+    <select id="sel-preset" data-css-var="--sel-style">
+      <option value="4px">Default</option>
+      <option value="0px">Glass</option>
+    </select>
+  </label>
+
+  <br /><br />
+  </div>
+
+
+    <div class="titlebar">
+        <div class="window-controls">
+            <button id="min-btn">&#x2212;</button>
+            <button id="max-btn">&#x25A1;</button>
+            <button id="close-btn">&#x2715;</button>
+        </div>
+    </div>
+
+    <a class="galleryurl" href="gallery.html" action="gallery.html">Gallery</a>
+    <form class="dragregion"></form>
+    <!--<form style="font-size: 1000px;">Hi</form>-->
+    <div class="topbar">
+        <!--<form class="headerbg">heeeee</form>-->
+        <form class="headerbg"></form>
+        
+    </div>
+
+    <script src="./renderer.js">
+    document.getElementById('min-btn').addEventListener('click', () => {
+        window.windowControls.minimize();
+      });
+
+      document.getElementById('max-btn').addEventListener('click', () => {
+        window.windowControls.maximize();
+      });
+
+      document.getElementById('close-btn').addEventListener('click', () => {
+        window.windowControls.close();
+      });
+  </script>
+</body>
+  
+  
+</html>
