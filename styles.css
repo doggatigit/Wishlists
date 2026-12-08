@@ -306,10 +306,40 @@ body{
     background-color: white;
 }
 
-.aap3{
-    top: 585px;
+.aap1{
+    background-color: rgba(100, 100, 80, 50%);
+    top: 660px;
+    width: 300px;
     position: absolute;
-    z-index: 30;
+    left: 20px;
+    border-radius: 25px;
+    outline: 3px solid gold; outline-offset: 4px;
+    user-select: none;
+}
+.aap2{
+    background-color: rgba(0, 0, 0, 25%);
+    color: white;
+    border-radius: 25px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 30px;
+    padding: 30px 30px;
+    left: 340px;
+    top: 660px;
+    right: 20px;
+    height: 240px;
+    position: absolute;
+    transition: out
+
+}
+.aap2:hover{
+
+    outline: 1px solid grey; outline-offset: var(--sel-style);
+}
+
+.aap3{
+    top: 905px;
+    position: absolute;
+    z-index: 33;
     width: 85px;
     height: 35px;
     right: 40px;
@@ -318,7 +348,11 @@ body{
     user-select: none;
     background-color: rgba(255, 255, 255, 75%);
     transition: background 0.15s;
-    display: none !important;
+    /* display: none !important; */
+}
+.aap3:hover{
+    cursor: pointer;
+    background-color: white;
 }
 
 
