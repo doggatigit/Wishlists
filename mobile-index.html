@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; connect-src 'self' https://github.com;">
+        <meta http-equiv="X-Content-Security-Policy" content="default-src 'self'; script-src 'self'">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Wishlists V1.0</title>
+        <link rel="stylesheet" href="mobile-styles.css">
+    </head>
+<body>
+    <!--<h1>Hello from Electron renderer!</h1>
+    <p>👋</p> -->
+    <p id="info"></p>
+
+    <!-- <a class="upos update-button" id="updbtn" href="https://github.com/doggatigit/Wishlists/releases" target="_blank">
+        <img class="update-button upos" src="Images/update.png" title="Donwload Updates">
+    </a> -->
+
+    <a class="upos set-button" style="z-index: 50;" href="mobile-settings.html">
+        <img class="set-button upos" src="Images/gear1.png" title="Settings">
+    </a>
+
+    <div class="titlebar">
+        <div class="window-controls">
+            <button id="min-btn">&#x2212;</button>
+            <button id="max-btn">&#x25A1;</button>
+            <button id="close-btn">&#x2715;</button>
+        </div>
+    </div>
+
+    <a class="galleryurl1" action="gallery.html"><strong>Gallery</strong></a>
+    <form class="dragregion"></form>
+    <!--<form style="font-size: 1000px;">Hi</form>-->
+    <div class="topbar">
+        <!--<form class="headerbg">heeeee</form>-->
+        <form class="headerbg"></form>
+        
+    </div>
+    <a href="mobile-c26.html" class="c261">Christmas 2026</a>
+    <img src="Images/C26.png" class="ctree26">
+    <a href="https://sites.google.com/view/ds-bday-wishlist-2026" target="_blank" class="b261">Donald's Birthday 2026</a>
+    <img src="Images/DBT26.png" class="bhat26">
+    <script src="./renderer.js">
+    document.getElementById('min-btn').addEventListener('click', () => {
+        window.windowControls.minimize();
+      });
+
+      document.getElementById('max-btn').addEventListener('click', () => {
+        window.windowControls.maximize();
+      });
+
+      document.getElementById('close-btn').addEventListener('click', () => {
+        window.windowControls.close();
+      });
+  </script>
+</body>
+  
+  
+</html>
